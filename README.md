@@ -1,2 +1,2 @@
-# hoho-0w0.github.io
-Little Bot Uploader
+# Little Bot Uploader
+Home, privacy policy and terms pages for a personal YouTube upload tool.
